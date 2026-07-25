@@ -1,0 +1,35 @@
+{
+  "policy": "mass A+B pool — 1/node + slower pace (reduce Access denied / web_only)",
+  "per_node_accounts": 1,
+  "between_accounts_s": [
+    5.0,
+    10.0
+  ],
+  "between_node_sleep_s": 3.0,
+  "device_start_min_gap_s": 5.0,
+  "A": [
+    "[飞鸟]美国05aws",
+    "[飞鸟]美国01aws",
+    "[红杏]🇺🇸 美国01",
+    "[红杏]🇪🇸 西班牙",
+    "[飞鸟]美国04aws",
+    "[红杏]🇨🇦 加拿大",
+    "[红杏]🇳🇴 挪威"
+  ],
+  "B": [
+    "[红杏]🇺🇸 美国原生01",
+    "[红杏]🇺🇸 美国原生02",
+    "[红杏]🇨🇭 瑞士",
+    "[红杏]🇩🇪 德国",
+    "[红杏]🇬🇧 英国家宽"
+  ],
+  "C_exclude": [
+    "[红杏]🇫🇷 法国",
+    "[红杏]🇸🇪 瑞典",
+    "[红杏]🇬🇧 英国",
+    "[红杏]🇺🇸 美国02",
+    "直连",
+    "IPv6"
+  ],
+  "source_summary": "./reg-proxy/trial-logs/summary_20x2_20260725_023535.json"
+}

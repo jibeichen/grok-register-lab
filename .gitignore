@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets & local
+config.json
+config.local.json
+output/
+*.log
+mail_credentials.txt
+accounts_*.txt
+
+# Proxies / local pools
+all_proxies.txt
+all_us_proxies.txt
+us_proxies_working.txt
+working_unique_nodes.txt
+*.txt
+!requirements.txt
+!extras/reg-proxy/working_unique_nodes.example.txt
+!extras/reg-proxy/*.md
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

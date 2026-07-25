@@ -1,0 +1,3 @@
+# one node name per line (from your Clash/mihomo selector names)
+# [example]US-01
+
